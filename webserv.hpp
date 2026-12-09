@@ -25,6 +25,10 @@
 # include <signal.h>
 # include <ctime>
 
+# ifndef POLLRDHUP
+#  define POLLRDHUP 0
+# endif
+
 # define TIME_OUT 30
 # define BUF_SIZE 1024
 
